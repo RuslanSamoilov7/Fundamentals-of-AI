@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Учебник для подготовки к экзамену по основам искусственного интеллекта. 40 вопросов с ответами.">
+
+    <title>Основы ИИ — Подготовка к экзамену</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">ИИ</span>
+
+                <span class="logo-text">
+                    <strong>Ruslan Samoilov</strong>
+                    <small>ОТВЕТЫ НА ЭКЗАМЕН</small>
+                </span>
+            </a>
+
+            <div class="header-label">
+                ОСНОВЫ ИСКУССТВЕННОГО ИНТЕЛЛЕКТА
+            </div>
+
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    <span class="eyebrow-dot"></span>
+                    ТВОЯ ПОДГОТОВКА К ЭКЗАМЕНУ
+                </div>
+
+                <h1>
+                    Основы<br>
+                    <span>искусственного интеллекта</span>
+                </h1>
+
+                <p class="hero-description">
+                    Все экзаменационные вопросы в одном месте.
+                    Изучай материал, проверяй свои знания
+                    и отслеживай прогресс подготовки.
+                </p>
+
+                <a href="#questions" class="primary-button">
+                    Перейти к вопросам
+                    <span>→</span>
+                </a>
+
+            </div>
+
+            <div class="progress-card">
+
+                <div class="progress-card-header">
+                    <span>ТВОЙ ПРОГРЕСС</span>
+                    <span class="progress-icon">↗</span>
+                </div>
+
+                <div class="progress-numbers">
+                    <strong id="learnedCount">0</strong>
+                    <span> / 40</span>
+                </div>
+
+                <p class="progress-description">
+                    вопросов выучено
+                </p>
+
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressBar"></div>
+                </div>
+
+                <div class="progress-bottom">
+                    <span id="progressPercent">0%</span>
+                    <span>Цель: 40 вопросов</span>
+                </div>
+
+                <div class="progress-divider"></div>
+
+                <div class="progress-info">
+                    <div>
+                        <strong>40</strong>
+                        <span>Всего вопросов</span>
+                    </div>
+
+                    <div>
+                        <strong id="remainingCount">40</strong>
+                        <span>Осталось выучить</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="questions-section" id="questions">
+
+            <div class="section-heading">
+
+                <div>
+                    <div class="section-eyebrow">МАТЕРИАЛЫ</div>
+
+                    <h2>Экзаменационные вопросы</h2>
+
+                    <p class="section-description">
+                        Выбери вопрос, чтобы открыть его подробный ответ.
+                    </p>
+                </div>
+
+                <div class="question-total">
+                    <strong>40</strong>
+                    <span>вопросов</span>
+                </div>
+
+            </div>
+
+            <div class="toolbar">
+
+                <div class="search-box">
+                    <span class="search-icon">⌕</span>
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Поиск по вопросам..."
+                        autocomplete="off"
+                    >
+                </div>
+
+                <div class="filter-buttons">
+
+                    <button class="filter-button active" data-filter="all">
+                        Все
+                    </button>
+
+                    <button class="filter-button" data-filter="not-learned">
+                        Не выучены
+                    </button>
+
+                    <button class="filter-button" data-filter="learned">
+                        Выучены
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="questions-grid" id="questionsGrid"></div>
+
+            <div class="empty-state" id="emptyState" hidden>
+
+                <div class="empty-icon">⌕</div>
+
+                <h3>Ничего не найдено</h3>
+
+                <p>
+                    Попробуй изменить поисковый запрос
+                    или выбрать другой фильтр.
+                </p>
+
+            </div>
+
+        </section>
+
+        <footer class="footer">
+
+            <div class="footer-line"></div>
+
+            <div class="footer-content">
+                <span>Ruslan Samoilov</span>
+                <span>Ответы на экзамен по основам искусственного интеллекта</span>
+                <span>Владимир 2027</span>
+            </div>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>
